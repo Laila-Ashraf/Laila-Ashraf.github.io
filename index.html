@@ -6,30 +6,31 @@
   <title>Laila Ashraf — Electrical &amp; Automation Control Engineer</title>
   <meta
     name="description"
-    content="Portfolio and interactive CV of Laila Ashraf, Electrical & Automation Control Engineer specializing in Computers & Control Engineering, embedded systems, microcontrollers, and hardware–software integration."
+    content="Portfolio and interactive CV of Laila Ashraf, Electrical & Automation Control Engineer specialized in Computers & Control Engineering, embedded systems, microcontrollers, and hardware–software integration."
   />
   <meta name="author" content="Laila Ashraf" />
   <meta property="og:title" content="Laila Ashraf — Electrical & Automation Control Engineer" />
   <meta
     property="og:description"
-    content="B.Sc. in Electrical Engineering (Computers & Control) — Suez Canal University. Embedded systems, automatic control, circuit simulation, Python, C++, and Flutter."
+    content="B.Sc. in Electrical Engineering (Computers & Control) — Suez Canal University. Automatic control, embedded systems, circuit simulation, Python, C++, and Flutter."
   />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/laila-portrait.jpg" />
   <meta name="theme-color" content="#BE185D" />
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Open+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <script>
     (function () {
       try {
         var saved = localStorage.getItem("theme");
-        var theme = saved || "light";
+        var theme = saved === "dark" ? "dark" : "light";
         document.documentElement.setAttribute("data-theme", theme);
       } catch (e) {
         document.documentElement.setAttribute("data-theme", "light");
@@ -40,7 +41,7 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header -->
+  <!-- Sticky Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Laila Ashraf home">
@@ -68,11 +69,11 @@
           aria-label="Switch color theme"
           title="Toggle light/dark mode"
         >
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
@@ -82,7 +83,7 @@
           href="assets/Laila_Ashraf_CV.pdf"
           download="Laila_Ashraf_CV.pdf"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>
             <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -96,38 +97,70 @@
           id="menu-toggle"
           aria-label="Open navigation menu"
           aria-expanded="false"
-          aria-controls="mobile-nav"
+          aria-controls="mobile-drawer"
         >
-          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
           </svg>
         </button>
       </div>
     </div>
-
-    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#training">Training &amp; Certifications</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-primary mobile-cv-btn" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
-        Download CV (PDF)
-      </a>
-    </nav>
   </header>
+
+  <!-- Mobile Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    aria-label="Mobile navigation"
+    aria-hidden="true"
+  >
+    <div class="drawer-head">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">LA</span>
+        <span class="brand-text">
+          <strong>Laila Ashraf</strong>
+          <span>Control &amp; Embedded Eng.</span>
+        </span>
+      </div>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#about" class="drawer-link is-active"><span>About</span><span class="drawer-num">01</span></a>
+      <a href="#skills" class="drawer-link"><span>Skills</span><span class="drawer-num">02</span></a>
+      <a href="#projects" class="drawer-link"><span>Projects</span><span class="drawer-num">03</span></a>
+      <a href="#training" class="drawer-link"><span>Training</span><span class="drawer-num">04</span></a>
+      <a href="#education" class="drawer-link"><span>Education</span><span class="drawer-num">05</span></a>
+      <a href="#contact" class="drawer-link"><span>Contact</span><span class="drawer-num">06</span></a>
+    </nav>
+
+    <div class="drawer-foot">
+      <div class="drawer-theme-row">
+        <span>Appearance</span>
+        <button type="button" class="drawer-theme-btn" id="drawer-theme-toggle">Light</button>
+      </div>
+      <a class="btn btn-primary drawer-cv-btn" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span>Download CV (PDF)</span>
+      </a>
+    </div>
+  </aside>
 
   <main id="main-content">
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-dot-bg" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
           <div class="status-pill">
@@ -138,20 +171,18 @@
           <h1 id="hero-title">Laila Ashraf</h1>
           <p class="hero-role">
             <span>Electrical &amp; Automation Control Engineer</span>
-            <span class="role-sep" aria-hidden="true">|</span>
-            <span>Computers &amp; Control Engineering</span>
+            <span class="hero-role-sub">Computers &amp; Control Engineering</span>
           </p>
 
           <p class="hero-summary">
-            Electrical Engineering graduate specialized in Computers and Control Engineering with a solid
-            foundation in automatic control, embedded systems, microcontrollers, circuit simulation, and
-            hardware–software integration. Ready to contribute to engineering operations, control systems,
-            and industrial automation.
+            Engineering graduate focused on automatic control, embedded systems, microcontrollers,
+            circuit simulation, and hardware–software integration—combining technical precision with
+            practical academic execution.
           </p>
 
           <div class="hero-cta">
             <a class="btn btn-primary" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -160,7 +191,7 @@
             </a>
 
             <a class="btn btn-secondary" href="#contact">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                 <path d="m22 7-10 6L2 7"></path>
               </svg>
@@ -168,7 +199,7 @@
             </a>
 
             <button type="button" class="btn btn-ghost" id="print-cv-btn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="6 9 6 2 18 2 18 9"></polyline>
                 <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
                 <rect x="6" y="14" width="12" height="8"></rect>
@@ -178,76 +209,43 @@
           </div>
         </div>
 
-        <!-- Engineering Snapshot Card -->
-        <aside class="snapshot-card" aria-label="Candidate snapshot">
-          <div class="snapshot-header">
-            <span class="snapshot-label">Profile Overview</span>
-            <span class="snapshot-code">ENG · 2026</span>
-          </div>
+        <!-- Orbital Portrait Showcase -->
+        <div class="hero-portrait-wrap">
+          <div class="orbital-stage">
+            <span class="orbit-ring orbit-ring-outer" aria-hidden="true"></span>
+            <span class="orbit-ring orbit-ring-inner" aria-hidden="true"></span>
 
-          <dl class="snapshot-list">
-            <div>
-              <dt>Degree</dt>
-              <dd>B.Sc. Electrical Engineering</dd>
-            </div>
-            <div>
-              <dt>Major</dt>
-              <dd>Computers &amp; Control Engineering</dd>
-            </div>
-            <div>
-              <dt>University</dt>
-              <dd>Suez Canal University <span class="nowrap">(2021–2026)</span></dd>
-            </div>
-            <div>
-              <dt>Overall Grade</dt>
-              <dd><span class="grade-badge">Very Good</span></dd>
-            </div>
-            <div>
-              <dt>Location</dt>
-              <dd>Ismailia, Egypt</dd>
-            </div>
-            <div>
-              <dt>Languages</dt>
-              <dd>Arabic (Native) · English (Intermediate)</dd>
-            </div>
-          </dl>
+            <span class="orbit-chip orbit-chip-top" aria-hidden="true">&lt;Laila /&gt;</span>
 
-          <div class="snapshot-links">
-            <a href="https://linkedin.com/in/laila-ashraf-849640306" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.8c0-1.86-.03-4.25-2.6-4.25-2.6 0-3 2.03-3 4.12V23h-4V8z"></path>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
-              </svg>
-              <span>GitHub</span>
-            </a>
-            <a href="mailto:laila.ashraf.gamil@gmail.com" aria-label="Send email">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-10 6L2 7"></path>
-              </svg>
-              <span>Email</span>
-            </a>
+            <div class="portrait-frame">
+              <img
+                src="assets/laila-portrait.jpg"
+                alt="Laila Ashraf smiling while holding a bouquet of pink and white flowers"
+                width="360"
+                height="360"
+              />
+            </div>
+
+            <span class="orbit-chip orbit-chip-bottom">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span><strong>Available</strong> for hire</span>
+            </span>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
     <!-- Print-Only Contact Bar -->
     <div class="print-contact-bar" aria-hidden="true">
-      Ismailia, Egypt &nbsp;|&nbsp; +201228149885 &nbsp;|&nbsp; laila.ashraf.gamil@gmail.com &nbsp;|&nbsp;
+      Ismailia, Egypt &nbsp;|&nbsp; +20 122 814 9885 &nbsp;|&nbsp; laila.ashraf.gamil@gmail.com &nbsp;|&nbsp;
       linkedin.com/in/laila-ashraf-849640306 &nbsp;|&nbsp; github.com/Laila-Ashraf
     </div>
 
-    <!-- About -->
+    <!-- 01 — Profile -->
     <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">01 — Profile</span>
+          <span class="section-eyebrow">01 — PROFILE</span>
           <h2 id="about-heading">Professional Summary</h2>
         </div>
 
@@ -265,9 +263,8 @@
           <div class="pillars-grid">
             <article class="pillar-card">
               <div class="pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20V10M18 20V4M6 20v-4"></path>
                 </svg>
               </div>
               <h3>Control &amp; Automation</h3>
@@ -276,7 +273,7 @@
 
             <article class="pillar-card">
               <div class="pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="4" y="4" width="16" height="16" rx="2"></rect>
                   <rect x="9" y="9" width="6" height="6"></rect>
                   <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
@@ -288,7 +285,7 @@
 
             <article class="pillar-card">
               <div class="pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="16 18 22 12 16 6"></polyline>
                   <polyline points="8 6 2 12 8 18"></polyline>
                 </svg>
@@ -301,13 +298,13 @@
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- 02 — Technical Skills -->
     <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-head section-head-row">
           <div>
-            <span class="section-eyebrow">02 — Capabilities</span>
-            <h2 id="skills-heading">Technical Skills</h2>
+            <span class="section-eyebrow">02 — TECHNICAL SKILLS</span>
+            <h2 id="skills-heading">Engineering Capabilities</h2>
           </div>
 
           <div class="filter-bar" role="group" aria-label="Filter technical skills">
@@ -323,8 +320,8 @@
           <article class="skill-card reveal" data-category="control">
             <div class="skill-card-head">
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                 </svg>
               </span>
               <h3>Electrical &amp; Control</h3>
@@ -344,10 +341,8 @@
           <article class="skill-card reveal" data-category="hardware">
             <div class="skill-card-head">
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                  <rect x="9" y="9" width="6" height="6"></rect>
-                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
                 </svg>
               </span>
               <h3>Hardware &amp; Tools</h3>
@@ -365,9 +360,9 @@
           <article class="skill-card reveal" data-category="programming">
             <div class="skill-card-head">
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
                 </svg>
               </span>
               <h3>Programming</h3>
@@ -383,7 +378,7 @@
           <article class="skill-card reveal" data-category="additional">
             <div class="skill-card-head">
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="3"></circle>
                   <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
                 </svg>
@@ -402,39 +397,37 @@
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- 03 — Projects -->
     <section class="section" id="projects" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">03 — Selected Work</span>
+          <span class="section-eyebrow">03 — PROJECTS</span>
           <h2 id="projects-heading">Academic &amp; Technical Projects</h2>
         </div>
 
         <div class="projects-grid">
           <article class="project-card reveal">
-            <div class="project-visual project-visual-embedded" aria-hidden="true">
-              <svg viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 460 150" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <pattern id="circuit-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
                   </pattern>
                 </defs>
-                <rect width="360" height="120" fill="url(#circuit-grid)"/>
-                <path d="M20 60h68v-20h34M20 80h54v20h48M238 40h34v20h68M238 80h48V60h54" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="20" cy="60" r="4" fill="#FBCFE8"/>
-                <circle cx="20" cy="80" r="4" fill="#F472B6"/>
-                <circle cx="340" cy="60" r="4" fill="#F9A8D4"/>
-                <rect x="122" y="24" width="116" height="72" rx="8" fill="#500724" stroke="#F9A8D4" stroke-width="2"/>
-                <rect x="142" y="42" width="76" height="36" rx="4" fill="#831843" stroke="#FBCFE8" stroke-width="1.2"/>
-                <text x="180" y="64" text-anchor="middle" fill="#FDF2F8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">MCU · RTC</text>
+                <rect width="460" height="150" fill="url(#circuit-grid)"/>
+                <path d="M84 56h72l14 14h28M84 82h60l12 12h42M262 68h36l12-12h66M262 88h42l12 12h60" stroke="rgba(252,231,243,0.55)" stroke-width="1.6" stroke-linecap="round"/>
+                <rect x="198" y="42" width="64" height="66" rx="8" fill="rgba(80,7,36,0.65)" stroke="rgba(252,231,243,0.75)" stroke-width="1.6"/>
+                <rect x="210" y="54" width="40" height="42" rx="4" fill="rgba(190,24,93,0.45)" stroke="rgba(252,231,243,0.55)" stroke-width="1.2"/>
+                <circle cx="84" cy="56" r="3.5" fill="#FBCFE8"/>
+                <circle cx="84" cy="82" r="3.5" fill="#F472B6"/>
+                <circle cx="376" cy="56" r="3.5" fill="#FBCFE8"/>
+                <circle cx="376" cy="100" r="3.5" fill="#F472B6"/>
               </svg>
               <span class="project-type-badge">Hardware &amp; Control</span>
             </div>
 
             <div class="project-body">
               <h3>Embedded Systems &amp; Arduino Projects</h3>
-              <p class="project-sub">Microcontroller Control · Circuit Simulation · Hardware Integration</p>
-
               <ul class="detail-list">
                 <li>Developed academic projects using Arduino Uno and electronic components.</li>
                 <li>Worked with sensors, LCD displays, and Real-Time Clock modules.</li>
@@ -450,34 +443,39 @@
                 <li>LCD 16x2</li>
                 <li>DS1307 / DS3232 RTC</li>
               </ul>
+
+              <button type="button" class="project-more-btn" data-open-modal="embedded">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </button>
             </div>
           </article>
 
           <article class="project-card reveal">
             <div class="project-visual project-visual-app" aria-hidden="true">
-              <svg viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg viewBox="0 0 460 150" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <pattern id="app-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
                   </pattern>
                 </defs>
-                <rect width="360" height="120" fill="url(#app-grid)"/>
-                <rect x="132" y="18" width="96" height="84" rx="14" fill="#500724" stroke="#F9A8D4" stroke-width="2"/>
-                <rect x="148" y="34" width="64" height="52" rx="6" fill="#831843"/>
-                <text x="180" y="64" text-anchor="middle" fill="#FDF2F8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">EMA2A</text>
-                <path d="M56 60h62M242 60h62" stroke="#F9A8D4" stroke-width="2" stroke-dasharray="5 5"/>
-                <circle cx="56" cy="60" r="14" fill="#831843" stroke="#FBCFE8" stroke-width="1.5"/>
-                <circle cx="304" cy="60" r="14" fill="#831843" stroke="#F9A8D4" stroke-width="1.5"/>
-                <path d="M51 60h10M56 55v10" stroke="#FDF2F8" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="m298 60 4 4 8-8" stroke="#FBCFE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect width="460" height="150" fill="url(#app-grid)"/>
+                <rect x="118" y="34" width="46" height="82" rx="9" fill="rgba(80,7,36,0.6)" stroke="rgba(252,231,243,0.75)" stroke-width="1.6"/>
+                <rect x="128" y="48" width="26" height="54" rx="4" fill="rgba(236,72,153,0.22)"/>
+                <path d="M164 75h42M262 75h44" stroke="rgba(252,231,243,0.65)" stroke-width="1.6" stroke-dasharray="4 4"/>
+                <polygon points="200,70 209,75 200,80" fill="rgba(252,231,243,0.75)"/>
+                <polygon points="300,70 309,75 300,80" fill="rgba(252,231,243,0.75)"/>
+                <rect x="208" y="54" width="54" height="42" rx="8" fill="rgba(80,7,36,0.65)" stroke="rgba(252,231,243,0.75)" stroke-width="1.6"/>
+                <circle cx="326" cy="75" r="20" fill="rgba(80,7,36,0.55)" stroke="rgba(252,231,243,0.75)" stroke-width="1.6"/>
+                <circle cx="326" cy="75" r="6" fill="none" stroke="#FBCFE8" stroke-width="1.8"/>
               </svg>
               <span class="project-type-badge">Mobile &amp; APIs</span>
             </div>
 
             <div class="project-body">
               <h3>Ema2a — Arabic Sign Language Translation Application</h3>
-              <p class="project-sub">Application Logic · REST APIs · Software Architecture</p>
-
               <ul class="detail-list">
                 <li>Contributed to the development of a mobile application for Arabic Sign Language translation.</li>
                 <li>Worked with APIs, application logic, data handling, and software architecture.</li>
@@ -492,13 +490,20 @@
                 <li>Software Architecture</li>
                 <li>Debugging</li>
               </ul>
+
+              <button type="button" class="project-more-btn" data-open-modal="ema2a">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </button>
             </div>
           </article>
         </div>
 
         <div class="projects-footer reveal">
           <p>More code and academic repositories are available on GitHub.</p>
-          <a class="btn btn-secondary btn-sm" href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-outline-rose btn-sm" href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
             </svg>
@@ -508,23 +513,17 @@
       </div>
     </section>
 
-    <!-- Training & Certifications -->
+    <!-- 04 — Training & Certifications -->
     <section class="section section-alt" id="training" aria-labelledby="training-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">04 — Credentials</span>
+          <span class="section-eyebrow">04 — TRAINING &amp; CERTIFICATIONS</span>
           <h2 id="training-heading">Training, Certifications &amp; Competitive Programming</h2>
         </div>
 
         <div class="credentials-grid">
           <div class="panel reveal">
-            <h3 class="panel-title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-              </svg>
-              <span>Training &amp; Programs</span>
-            </h3>
+            <h3 class="panel-title">Training &amp; Programs</h3>
 
             <ol class="timeline">
               <li>
@@ -542,60 +541,51 @@
             </ol>
 
             <div class="ecpc-box">
-              <div class="ecpc-badge">ECPC Egypt</div>
-              <h4>Competitive Programming — Problem Solving</h4>
-              <p>
-                Developed algorithmic thinking, logical reasoning, and problem-solving skills through
-                competitive programming.
-              </p>
+              <div class="ecpc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="ecpc-head">
+                  <strong>ECPC Egypt</strong>
+                  <span class="ecpc-tag">Competitive Programming · Problem Solving</span>
+                </div>
+                <p>
+                  Developed algorithmic thinking, logical reasoning, and problem-solving skills through
+                  competitive programming.
+                </p>
+              </div>
             </div>
           </div>
 
           <div class="panel reveal">
-            <h3 class="panel-title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="8" r="6"></circle>
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
-              </svg>
-              <span>Certifications</span>
-            </h3>
+            <h3 class="panel-title">Certifications</h3>
 
             <ul class="cert-list">
               <li>
                 <span class="cert-check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </span>
-                <div>
-                  <strong>Huawei ICT Academy — HCIA-AI V4.0</strong>
-                  <span>Artificial Intelligence Certification</span>
-                </div>
+                <strong>Huawei ICT Academy — HCIA-AI V4.0</strong>
               </li>
               <li>
                 <span class="cert-check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </span>
-                <div>
-                  <strong>Introduction to Python &amp; Intermediate Python</strong>
-                  <span>Programming Foundations &amp; Data Handling</span>
-                </div>
+                <strong>Introduction to Python &amp; Intermediate Python</strong>
               </li>
               <li>
                 <span class="cert-check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </span>
-                <div>
-                  <strong>Introduction to SQL &amp; Intermediate SQL</strong>
-                  <span>Relational Databases &amp; Querying</span>
-                </div>
+                <strong>Introduction to SQL &amp; Intermediate SQL</strong>
               </li>
               <li>
                 <span class="cert-check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </span>
-                <div>
-                  <strong>Introduction to Cloud Computing</strong>
-                  <span>Cloud Infrastructure Fundamentals</span>
-                </div>
+                <strong>Introduction to Cloud Computing</strong>
               </li>
             </ul>
           </div>
@@ -603,11 +593,11 @@
       </div>
     </section>
 
-    <!-- Education, Soft Skills & Languages -->
+    <!-- 05 — Education & Profile -->
     <section class="section" id="education" aria-labelledby="education-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">05 — Background</span>
+          <span class="section-eyebrow">05 — EDUCATION &amp; PROFILE</span>
           <h2 id="education-heading">Education, Soft Skills &amp; Languages</h2>
         </div>
 
@@ -620,7 +610,7 @@
             <h3>Faculty of Engineering, Suez Canal University</h3>
             <p class="edu-degree">B.Sc. in Electrical Engineering — Computers and Control Engineering</p>
             <p class="edu-location">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
@@ -666,61 +656,82 @@
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- 06 — Contact -->
     <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-card reveal">
           <div class="contact-intro">
-            <span class="contact-eyebrow">06 — Get In Touch</span>
+            <span class="contact-eyebrow">06 — GET IN TOUCH</span>
             <h2 id="contact-heading">Ready to Contribute to Your Engineering Team</h2>
             <p>
-              Feel free to reach out for Electrical &amp; Automation Control Engineering roles,
-              embedded systems internships, graduate programs, or engineering collaborations.
+              Available for Electrical &amp; Automation Control Engineering, Embedded Systems,
+              and Control Engineering opportunities.
             </p>
             <div class="contact-cta-row">
               <a class="btn btn-light" href="mailto:laila.ashraf.gamil@gmail.com">
-                Send an Email
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-10 6L2 7"></path>
+                </svg>
+                <span>Send an Email</span>
               </a>
               <a class="btn btn-outline-light" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
-                Download CV (PDF)
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download CV (PDF)</span>
               </a>
             </div>
           </div>
 
-          <div class="contact-grid">
+          <div class="contact-tiles">
             <div class="contact-item">
-              <span class="contact-label">Email</span>
-              <a href="mailto:laila.ashraf.gamil@gmail.com">laila.ashraf.gamil@gmail.com</a>
-              <button type="button" class="copy-btn" data-copy="laila.ashraf.gamil@gmail.com" aria-label="Copy email address">
-                Copy
-              </button>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:laila.ashraf.gamil@gmail.com">laila.ashraf.gamil@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="laila.ashraf.gamil@gmail.com" aria-label="Copy email address">Copy</button>
             </div>
 
             <div class="contact-item">
-              <span class="contact-label">Phone</span>
-              <a href="tel:+201228149885">+20 122 814 9885</a>
-              <button type="button" class="copy-btn" data-copy="+201228149885" aria-label="Copy phone number">
-                Copy
-              </button>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+201228149885">+20 122 814 9885</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+201228149885" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="contact-row-split">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://linkedin.com/in/laila-ashraf-849640306" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/laila-ashraf-84964...
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
+                    github.com/Laila-Ashraf
+                  </a>
+                </div>
+              </div>
             </div>
 
             <div class="contact-item">
-              <span class="contact-label">LinkedIn</span>
-              <a href="https://linkedin.com/in/laila-ashraf-849640306" target="_blank" rel="noopener noreferrer">
-                linkedin.com/in/laila-ashraf-849640306
-              </a>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">GitHub</span>
-              <a href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
-                github.com/Laila-Ashraf
-              </a>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">Location</span>
-              <span>Ismailia, Egypt</span>
+              <div>
+                <span class="contact-label">Location</span>
+                <span>Ismailia, Egypt</span>
+              </div>
+              <svg class="contact-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
             </div>
           </div>
         </div>
@@ -731,12 +742,139 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year">2026</span> Laila Ashraf — Electrical &amp; Automation Control Engineer</p>
-      <a href="#top" class="back-to-top">Back to top</a>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
     </div>
   </footer>
 
+  <!-- Projects Deep Dive Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <article
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">PROJECT DEEP DIVE</span>
+          <h2 id="modal-title">Academic &amp; Technical Case Studies</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project deep dive">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Select project">
+        <button type="button" role="tab" class="modal-tab is-active" aria-selected="true" data-tab="embedded">
+          01 &middot; Embedded Systems &amp; Arduino
+        </button>
+        <button type="button" role="tab" class="modal-tab" aria-selected="false" data-tab="ema2a">
+          02 &middot; Ema2a Sign Language App
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-panel" id="panel-embedded" role="tabpanel">
+          <div class="modal-panel-head">
+            <div>
+              <span class="modal-kicker">HARDWARE &amp; CONTROL</span>
+              <h3>Embedded Systems &amp; Arduino Projects</h3>
+            </div>
+            <span class="modal-badge">Arduino Uno &middot; Proteus</span>
+          </div>
+
+          <div class="modal-steps">
+            <div class="modal-step">
+              <span>01 &middot; SENSING &amp; TIMING</span>
+              <p>Interfaced sensors, LCD 16x2 displays, and DS1307 / DS3232 Real-Time Clock modules.</p>
+            </div>
+            <div class="modal-step">
+              <span>02 &middot; CONTROL LOGIC</span>
+              <p>Implemented microcontroller control logic on Arduino Uno for deterministic behavior.</p>
+            </div>
+            <div class="modal-step">
+              <span>03 &middot; SIMULATION &amp; TEST</span>
+              <p>Simulated and verified electronic circuits in Proteus prior to hardware integration.</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h4>Key Engineering Work</h4>
+            <ul class="detail-list">
+              <li>Developed academic projects using Arduino Uno and electronic components.</li>
+              <li>Worked with sensors, LCD displays, and Real-Time Clock modules.</li>
+              <li>Implemented control logic using microcontrollers.</li>
+              <li>Simulated and tested electronic circuits using Proteus.</li>
+              <li>Integrated hardware and software components to achieve required system functionality.</li>
+            </ul>
+          </div>
+
+          <ul class="tech-pills">
+            <li>Arduino Uno</li>
+            <li>Proteus</li>
+            <li>Sensors</li>
+            <li>LCD 16x2</li>
+            <li>DS1307 / DS3232 RTC</li>
+          </ul>
+        </div>
+
+        <div class="modal-panel" id="panel-ema2a" role="tabpanel" hidden>
+          <div class="modal-panel-head">
+            <div>
+              <span class="modal-kicker">MOBILE &amp; APIS</span>
+              <h3>Ema2a — Arabic Sign Language Translation Application</h3>
+            </div>
+            <span class="modal-badge">Flutter &middot; Dart &middot; REST APIs</span>
+          </div>
+
+          <div class="modal-steps">
+            <div class="modal-step">
+              <span>01 &middot; ARCHITECTURE</span>
+              <p>Structured application logic, data handling, and modular mobile software architecture.</p>
+            </div>
+            <div class="modal-step">
+              <span>02 &middot; API INTEGRATION</span>
+              <p>Connected Flutter/Dart client workflows with REST APIs for Arabic Sign Language translation.</p>
+            </div>
+            <div class="modal-step">
+              <span>03 &middot; DEBUGGING</span>
+              <p>Applied systematic problem-solving and debugging throughout development.</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h4>Key Contributions</h4>
+            <ul class="detail-list">
+              <li>Contributed to the development of a mobile application for Arabic Sign Language translation.</li>
+              <li>Worked with APIs, application logic, data handling, and software architecture.</li>
+              <li>Used Flutter/Dart and REST APIs during application development.</li>
+              <li>Applied problem-solving and debugging skills throughout the development process.</li>
+            </ul>
+          </div>
+
+          <ul class="tech-pills">
+            <li>Flutter</li>
+            <li>Dart</li>
+            <li>REST APIs</li>
+            <li>Software Architecture</li>
+            <li>Debugging</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modal-repo-link" href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
+          View repositories on GitHub &rarr;
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" id="modal-done">Back to Portfolio</button>
+      </div>
+    </article>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
