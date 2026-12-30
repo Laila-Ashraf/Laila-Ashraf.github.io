@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laila Ashraf — Electrical &amp; Automation Control Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio and interactive CV of Laila Ashraf, Electrical & Automation Control Engineer specializing in Computers & Control Engineering, embedded systems, microcontrollers, and hardware–software integration."
+  />
+  <meta name="author" content="Laila Ashraf" />
+  <meta property="og:title" content="Laila Ashraf — Electrical & Automation Control Engineer" />
+  <meta
+    property="og:description"
+    content="B.Sc. in Electrical Engineering (Computers & Control) — Suez Canal University. Embedded systems, automatic control, circuit simulation, Python, C++, and Flutter."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#BE185D" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Laila Ashraf home">
+        <span class="brand-mark" aria-hidden="true">LA</span>
+        <span class="brand-text">
+          <strong>Laila Ashraf</strong>
+          <span>Control &amp; Embedded Eng.</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#training">Training</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          class="btn btn-primary btn-sm header-cv-btn"
+          href="assets/Laila_Ashraf_CV.pdf"
+          download="Laila_Ashraf_CV.pdf"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download CV</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#training">Training &amp; Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary mobile-cv-btn" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
+        Download CV (PDF)
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Electrical &amp; Automation Control Opportunities</span>
+          </div>
+
+          <h1 id="hero-title">Laila Ashraf</h1>
+          <p class="hero-role">
+            <span>Electrical &amp; Automation Control Engineer</span>
+            <span class="role-sep" aria-hidden="true">|</span>
+            <span>Computers &amp; Control Engineering</span>
+          </p>
+
+          <p class="hero-summary">
+            Electrical Engineering graduate specialized in Computers and Control Engineering with a solid
+            foundation in automatic control, embedded systems, microcontrollers, circuit simulation, and
+            hardware–software integration. Ready to contribute to engineering operations, control systems,
+            and industrial automation.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV (PDF)</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+
+            <button type="button" class="btn btn-ghost" id="print-cv-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Print Page</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Engineering Snapshot Card -->
+        <aside class="snapshot-card" aria-label="Candidate snapshot">
+          <div class="snapshot-header">
+            <span class="snapshot-label">Profile Overview</span>
+            <span class="snapshot-code">ENG · 2026</span>
+          </div>
+
+          <dl class="snapshot-list">
+            <div>
+              <dt>Degree</dt>
+              <dd>B.Sc. Electrical Engineering</dd>
+            </div>
+            <div>
+              <dt>Major</dt>
+              <dd>Computers &amp; Control Engineering</dd>
+            </div>
+            <div>
+              <dt>University</dt>
+              <dd>Suez Canal University <span class="nowrap">(2021–2026)</span></dd>
+            </div>
+            <div>
+              <dt>Overall Grade</dt>
+              <dd><span class="grade-badge">Very Good</span></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Ismailia, Egypt</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>Arabic (Native) · English (Intermediate)</dd>
+            </div>
+          </dl>
+
+          <div class="snapshot-links">
+            <a href="https://linkedin.com/in/laila-ashraf-849640306" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.8c0-1.86-.03-4.25-2.6-4.25-2.6 0-3 2.03-3 4.12V23h-4V8z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:laila.ashraf.gamil@gmail.com" aria-label="Send email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Print-Only Contact Bar -->
+    <div class="print-contact-bar" aria-hidden="true">
+      Ismailia, Egypt &nbsp;|&nbsp; +201228149885 &nbsp;|&nbsp; laila.ashraf.gamil@gmail.com &nbsp;|&nbsp;
+      linkedin.com/in/laila-ashraf-849640306 &nbsp;|&nbsp; github.com/Laila-Ashraf
+    </div>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">01 — Profile</span>
+          <h2 id="about-heading">Professional Summary</h2>
+        </div>
+
+        <div class="about-layout reveal">
+          <p class="about-text">
+            Electrical Engineering graduate specialized in Computers and Control Engineering, with a strong
+            academic foundation in automatic control, embedded systems, microcontrollers, programming, and
+            electrical engineering fundamentals. Familiar with Arduino, circuit simulation, sensors,
+            real-time systems, Python, C++, and technical problem-solving. Engineering background supported
+            by practical academic work in hardware and software integration. Highly motivated to start a
+            professional career in Electrical &amp; Automation Control Engineering and develop hands-on
+            experience in engineering operations, control systems, and automation.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <h3>Control &amp; Automation</h3>
+              <p>Automatic control fundamentals, control systems, sensors, actuators, and basic automation concepts.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </div>
+              <h3>Embedded &amp; Hardware</h3>
+              <p>Microcontrollers, Arduino Uno, Proteus circuit simulation, LCD displays, and RTC modules.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Software Integration</h3>
+              <p>Python, C++, JavaScript, Dart, Flutter/REST APIs, debugging, and hardware–software integration.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">02 — Capabilities</span>
+            <h2 id="skills-heading">Technical Skills</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter technical skills">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="control" aria-pressed="false">Electrical &amp; Control</button>
+            <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware &amp; Tools</button>
+            <button type="button" class="filter-btn" data-filter="programming" aria-pressed="false">Programming</button>
+            <button type="button" class="filter-btn" data-filter="additional" aria-pressed="false">Additional</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-category="control">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </span>
+              <h3>Electrical &amp; Control</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Automatic Control Fundamentals</li>
+              <li>Control Systems</li>
+              <li>Electrical Engineering Fundamentals</li>
+              <li>Sensors &amp; Actuators</li>
+              <li>Embedded Systems</li>
+              <li>Microcontrollers</li>
+              <li>Real-Time Systems</li>
+              <li>Basic Automation Concepts</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-category="hardware">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </span>
+              <h3>Hardware &amp; Tools</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Arduino Uno</li>
+              <li>Proteus</li>
+              <li>LCD 16x2</li>
+              <li>DS1307 / DS3232 RTC</li>
+              <li>Circuit Simulation</li>
+              <li>Hardware–Software Integration</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>C++</li>
+              <li>JavaScript</li>
+              <li>Dart</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-category="additional">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+              </span>
+              <h3>Additional Skills</h3>
+            </div>
+            <ul class="tag-list">
+              <li>REST APIs</li>
+              <li>Git &amp; GitHub</li>
+              <li>Database Fundamentals</li>
+              <li>Network Fundamentals</li>
+              <li>Problem Solving &amp; Debugging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">03 — Selected Work</span>
+          <h2 id="projects-heading">Academic &amp; Technical Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual project-visual-embedded" aria-hidden="true">
+              <svg viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="circuit-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="360" height="120" fill="url(#circuit-grid)"/>
+                <path d="M20 60h68v-20h34M20 80h54v20h48M238 40h34v20h68M238 80h48V60h54" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="20" cy="60" r="4" fill="#FBCFE8"/>
+                <circle cx="20" cy="80" r="4" fill="#F472B6"/>
+                <circle cx="340" cy="60" r="4" fill="#F9A8D4"/>
+                <rect x="122" y="24" width="116" height="72" rx="8" fill="#500724" stroke="#F9A8D4" stroke-width="2"/>
+                <rect x="142" y="42" width="76" height="36" rx="4" fill="#831843" stroke="#FBCFE8" stroke-width="1.2"/>
+                <text x="180" y="64" text-anchor="middle" fill="#FDF2F8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">MCU · RTC</text>
+              </svg>
+              <span class="project-type-badge">Hardware &amp; Control</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Embedded Systems &amp; Arduino Projects</h3>
+              <p class="project-sub">Microcontroller Control · Circuit Simulation · Hardware Integration</p>
+
+              <ul class="detail-list">
+                <li>Developed academic projects using Arduino Uno and electronic components.</li>
+                <li>Worked with sensors, LCD displays, and Real-Time Clock modules.</li>
+                <li>Implemented control logic using microcontrollers.</li>
+                <li>Simulated and tested electronic circuits using Proteus.</li>
+                <li>Integrated hardware and software components to achieve required system functionality.</li>
+              </ul>
+
+              <ul class="tech-pills" aria-label="Technologies used">
+                <li>Arduino Uno</li>
+                <li>Proteus</li>
+                <li>Sensors</li>
+                <li>LCD 16x2</li>
+                <li>DS1307 / DS3232 RTC</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual project-visual-app" aria-hidden="true">
+              <svg viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="app-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M24 0H0v24" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="360" height="120" fill="url(#app-grid)"/>
+                <rect x="132" y="18" width="96" height="84" rx="14" fill="#500724" stroke="#F9A8D4" stroke-width="2"/>
+                <rect x="148" y="34" width="64" height="52" rx="6" fill="#831843"/>
+                <text x="180" y="64" text-anchor="middle" fill="#FDF2F8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">EMA2A</text>
+                <path d="M56 60h62M242 60h62" stroke="#F9A8D4" stroke-width="2" stroke-dasharray="5 5"/>
+                <circle cx="56" cy="60" r="14" fill="#831843" stroke="#FBCFE8" stroke-width="1.5"/>
+                <circle cx="304" cy="60" r="14" fill="#831843" stroke="#F9A8D4" stroke-width="1.5"/>
+                <path d="M51 60h10M56 55v10" stroke="#FDF2F8" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="m298 60 4 4 8-8" stroke="#FBCFE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="project-type-badge">Mobile &amp; APIs</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Ema2a — Arabic Sign Language Translation Application</h3>
+              <p class="project-sub">Application Logic · REST APIs · Software Architecture</p>
+
+              <ul class="detail-list">
+                <li>Contributed to the development of a mobile application for Arabic Sign Language translation.</li>
+                <li>Worked with APIs, application logic, data handling, and software architecture.</li>
+                <li>Used Flutter/Dart and REST APIs during application development.</li>
+                <li>Applied problem-solving and debugging skills throughout the development process.</li>
+              </ul>
+
+              <ul class="tech-pills" aria-label="Technologies used">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>REST APIs</li>
+                <li>Software Architecture</li>
+                <li>Debugging</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <p>More code and academic repositories are available on GitHub.</p>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+            </svg>
+            <span>Visit github.com/Laila-Ashraf</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training & Certifications -->
+    <section class="section section-alt" id="training" aria-labelledby="training-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">04 — Credentials</span>
+          <h2 id="training-heading">Training, Certifications &amp; Competitive Programming</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="panel reveal">
+            <h3 class="panel-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Training &amp; Programs</span>
+            </h3>
+
+            <ol class="timeline">
+              <li>
+                <strong>Huawei ICT Academy</strong>
+                <span>Embedded Systems Training</span>
+              </li>
+              <li>
+                <strong>National Telecommunication Institute (NTI)</strong>
+                <span>AI Training</span>
+              </li>
+              <li>
+                <strong>Information Technology Institute (ITI)</strong>
+                <span>UI/UX Training</span>
+              </li>
+            </ol>
+
+            <div class="ecpc-box">
+              <div class="ecpc-badge">ECPC Egypt</div>
+              <h4>Competitive Programming — Problem Solving</h4>
+              <p>
+                Developed algorithmic thinking, logical reasoning, and problem-solving skills through
+                competitive programming.
+              </p>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+              <span>Certifications</span>
+            </h3>
+
+            <ul class="cert-list">
+              <li>
+                <span class="cert-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Huawei ICT Academy — HCIA-AI V4.0</strong>
+                  <span>Artificial Intelligence Certification</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Introduction to Python &amp; Intermediate Python</strong>
+                  <span>Programming Foundations &amp; Data Handling</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Introduction to SQL &amp; Intermediate SQL</strong>
+                  <span>Relational Databases &amp; Querying</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Introduction to Cloud Computing</strong>
+                  <span>Cloud Infrastructure Fundamentals</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Soft Skills & Languages -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">05 — Background</span>
+          <h2 id="education-heading">Education, Soft Skills &amp; Languages</h2>
+        </div>
+
+        <div class="edu-layout">
+          <article class="edu-card reveal">
+            <div class="edu-meta">
+              <span class="edu-years">2021 – 2026</span>
+              <span class="grade-badge">Overall Grade: Very Good</span>
+            </div>
+            <h3>Faculty of Engineering, Suez Canal University</h3>
+            <p class="edu-degree">B.Sc. in Electrical Engineering — Computers and Control Engineering</p>
+            <p class="edu-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Ismailia, Egypt</span>
+            </p>
+          </article>
+
+          <div class="panel reveal">
+            <h3 class="panel-title">Soft Skills</h3>
+            <ul class="tag-list soft-tags">
+              <li>Problem Solving</li>
+              <li>Analytical Thinking</li>
+              <li>Teamwork</li>
+              <li>Communication</li>
+              <li>Fast Learning</li>
+              <li>Attention to Detail</li>
+              <li>Technical Troubleshooting</li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel-title">Languages</h3>
+            <div class="lang-item">
+              <div class="lang-row">
+                <strong>Arabic</strong>
+                <span>Native</span>
+              </div>
+              <div class="lang-track" aria-hidden="true">
+                <span class="lang-fill" style="width: 100%;"></span>
+              </div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-row">
+                <strong>English</strong>
+                <span>Intermediate</span>
+              </div>
+              <div class="lang-track" aria-hidden="true">
+                <span class="lang-fill" style="width: 68%;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-intro">
+            <span class="contact-eyebrow">06 — Get In Touch</span>
+            <h2 id="contact-heading">Ready to Contribute to Your Engineering Team</h2>
+            <p>
+              Feel free to reach out for Electrical &amp; Automation Control Engineering roles,
+              embedded systems internships, graduate programs, or engineering collaborations.
+            </p>
+            <div class="contact-cta-row">
+              <a class="btn btn-light" href="mailto:laila.ashraf.gamil@gmail.com">
+                Send an Email
+              </a>
+              <a class="btn btn-outline-light" href="assets/Laila_Ashraf_CV.pdf" download="Laila_Ashraf_CV.pdf">
+                Download CV (PDF)
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:laila.ashraf.gamil@gmail.com">laila.ashraf.gamil@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="laila.ashraf.gamil@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+201228149885">+20 122 814 9885</a>
+              <button type="button" class="copy-btn" data-copy="+201228149885" aria-label="Copy phone number">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/laila-ashraf-849640306" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/laila-ashraf-849640306
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Laila-Ashraf" target="_blank" rel="noopener noreferrer">
+                github.com/Laila-Ashraf
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span>Ismailia, Egypt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Laila Ashraf — Electrical &amp; Automation Control Engineer</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
